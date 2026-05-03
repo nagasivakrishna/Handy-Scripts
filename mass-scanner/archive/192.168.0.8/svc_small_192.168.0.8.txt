@@ -1,0 +1,27 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-16 22:15 IST
+Nmap scan report for 192.168.0.8
+Host is up (0.00088s latency).
+Not shown: 990 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT     STATE  SERVICE        VERSION
+135/tcp  open   tcpwrapped
+139/tcp  open   tcpwrapped
+445/tcp  open   tcpwrapped
+903/tcp  open   tcpwrapped
+1524/tcp closed ingreslock
+1533/tcp closed virtual-places
+2179/tcp open   tcpwrapped
+2251/tcp closed dif-port
+3323/tcp closed active-net
+5357/tcp open   tcpwrapped
+
+Host script results:
+| smb2-security-mode: 
+|   3:1:1: 
+|_    Message signing enabled and required
+| smb2-time: 
+|   date: 2026-02-16T16:45:52
+|_  start_date: N/A
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 37.32 seconds

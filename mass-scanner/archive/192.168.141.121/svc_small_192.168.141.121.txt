@@ -1,0 +1,17 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-20 18:45 IST
+Nmap scan report for 192.168.141.121
+Host is up (0.074s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.3p1 Ubuntu 1ubuntu0.1 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   3072 49:9b:1a:21:d2:1a:d0:8b:78:02:ff:28:60:0b:a2:62 (RSA)
+|   256 1e:00:ff:8f:ae:1c:89:7a:60:6c:c0:07:e3:b6:19:9f (ECDSA)
+|_  256 2f:ef:b7:4f:39:ba:f5:ab:32:b0:3c:19:df:05:5f:d5 (ED25519)
+80/tcp open  http    Apache httpd 2.4.38 ((Debian))
+|_http-server-header: Apache/2.4.38 (Debian)
+|_http-title: S3C U.S. National Lab
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 9.63 seconds

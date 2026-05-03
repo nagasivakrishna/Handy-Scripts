@@ -1,0 +1,28 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-16 22:04 IST
+Stats: 0:06:56 elapsed; 0 hosts completed (1 up), 1 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 99.99% done; ETC: 22:11 (0:00:00 remaining)
+Warning: 192.168.0.8 giving up on port because retransmission cap hit (3).
+Nmap scan report for 192.168.0.8
+Host is up (0.085s latency).
+Not shown: 33789 closed tcp ports (reset), 31729 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+913/tcp   open  apex-edge
+1462/tcp  open  world-lm
+2179/tcp  open  vmrdp
+5040/tcp  open  unknown
+5357/tcp  open  wsdapi
+49664/tcp open  unknown
+49665/tcp open  unknown
+49666/tcp open  unknown
+49667/tcp open  unknown
+49668/tcp open  unknown
+49669/tcp open  unknown
+51151/tcp open  unknown
+51961/tcp open  unknown
+61198/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 653.74 seconds

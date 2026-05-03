@@ -1,0 +1,79 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-02-16 22:06 IST
+Nmap scan report for 192.168.0.1
+Host is up (0.069s latency).
+Not shown: 782 filtered tcp ports (no-response), 213 closed tcp ports (reset)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT     STATE SERVICE VERSION
+22/tcp   open  ssh     Dropbear sshd 2020.80 (protocol 2.0)
+23/tcp   open  telnet  BusyBox telnetd 1.14.0 or later (TP-LINK ADSL2+ router telnetd)
+53/tcp   open  domain  dnsmasq 2.85
+| dns-nsid: 
+|_  bind.version: dnsmasq-2.85
+80/tcp   open  http
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.1 200 OK
+|     Content-Type: text/html; charset=utf-8
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Security-Policy: frame-ancestors 'none'
+|     Content-Length: 81182
+|     X-Frame-Options: SAMEORIGIN
+|     Set-Cookie: JSESSIONID=deleted; Expires=Thu, 01 Jan 1970 00:00:01 GMT; Path=/; HttpOnly
+|     Connection: keep-alive
+|     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+|     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+|     <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+|     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+|     <head>
+|     <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.ico"/>
+|     <link rel="stylesheet" href="../css/main.css"/>
+|     <link rel="stylesheet" href="../css/login.css"/>
+|     <link rel="stylesheet" href="../css/jquery.tpInput.css"/>
+|     <script src="../js/jquery-1.8.3.min.js" type="text/javascript"
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.1 405 Method Not Allowed
+|     Content-Type: text/html; charset=utf-8
+|     Content-Length: 124
+|     X-Frame-Options: SAMEORIGIN
+|     Set-Cookie: JSESSIONID=deleted; Expires=Thu, 01 Jan 1970 00:00:01 GMT; Path=/; HttpOnly
+|     Connection: close
+|_    <html><head><title>405 Method Not Allowed</title></head><body><center><h1>405 Method Not Allowed</h1></center></body></html>
+1900/tcp open  upnp    Portable SDK for UPnP devices 1.6.19 (Linux 4.4.198; UPnP 1.0)
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.95%I=7%D=2/16%Time=6993478B%P=x86_64-pc-linux-gnu%r(GetR
+SF:equest,13E4C,"HTTP/1\.1\x20200\x20OK\r\nContent-Type:\x20text/html;\x20
+SF:charset=utf-8\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-Security-Pol
+SF:icy:\x20frame-ancestors\x20'none'\r\nContent-Length:\x2081182\r\nX-Fram
+SF:e-Options:\x20SAMEORIGIN\r\nSet-Cookie:\x20JSESSIONID=deleted;\x20Expir
+SF:es=Thu,\x2001\x20Jan\x201970\x2000:00:01\x20GMT;\x20Path=/;\x20HttpOnly
+SF:\r\nConnection:\x20keep-alive\r\n\r\n<!DOCTYPE\x20html\x20PUBLIC\x20\"-
+SF://W3C//DTD\x20XHTML\x201\.0\x20Transitional//EN\"\r\n\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\"http://www\.w3\.org/TR/xhtml1/DTD/xhtml1-transitional\.
+SF:dtd\">\r\n<html\x20xmlns=\"http://www\.w3\.org/1999/xhtml\"\x20xml:lang
+SF:=\"en\"\x20lang=\"en\">\r\n<meta\x20http-equiv=\"Content-Type\"\x20cont
+SF:ent=\"text/html;\x20charset=utf-8\"/>\r\n\r\n<head>\r\n\x20\x20\x20\x20
+SF:<link\x20rel=\"shortcut\x20icon\"\x20type=\"image/x-icon\"\x20href=\"\.
+SF:\./img/favicon\.ico\"/>\r\n\x20\x20\x20\x20<link\x20rel=\"stylesheet\"\
+SF:x20href=\"\.\./css/main\.css\"/>\r\n\x20\x20\x20\x20<link\x20rel=\"styl
+SF:esheet\"\x20href=\"\.\./css/login\.css\"/>\r\n\x20\x20\x20\x20<link\x20
+SF:rel=\"stylesheet\"\x20href=\"\.\./css/jquery\.tpInput\.css\"/>\r\n\r\n\
+SF:x20\x20\x20\x20<script\x20src=\"\.\./js/jquery-1\.8\.3\.min\.js\"\x20ty
+SF:pe=\"text/javascript\"")%r(HTTPOptions,165,"HTTP/1\.1\x20405\x20Method\
+SF:x20Not\x20Allowed\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nCo
+SF:ntent-Length:\x20124\r\nX-Frame-Options:\x20SAMEORIGIN\r\nSet-Cookie:\x
+SF:20JSESSIONID=deleted;\x20Expires=Thu,\x2001\x20Jan\x201970\x2000:00:01\
+SF:x20GMT;\x20Path=/;\x20HttpOnly\r\nConnection:\x20close\r\n\r\n<html><he
+SF:ad><title>405\x20Method\x20Not\x20Allowed</title></head><body><center><
+SF:h1>405\x20Method\x20Not\x20Allowed</h1></center></body></html>")%r(RTSP
+SF:Request,165,"HTTP/1\.1\x20405\x20Method\x20Not\x20Allowed\r\nContent-Ty
+SF:pe:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x20124\r\nX-Frame
+SF:-Options:\x20SAMEORIGIN\r\nSet-Cookie:\x20JSESSIONID=deleted;\x20Expire
+SF:s=Thu,\x2001\x20Jan\x201970\x2000:00:01\x20GMT;\x20Path=/;\x20HttpOnly\
+SF:r\nConnection:\x20close\r\n\r\n<html><head><title>405\x20Method\x20Not\
+SF:x20Allowed</title></head><body><center><h1>405\x20Method\x20Not\x20Allo
+SF:wed</h1></center></body></html>");
+Service Info: OS: Linux; Device: WAP; CPE: cpe:/o:linux:linux_kernel, cpe:/o:linux:linux_kernel:4.4.198
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 159.12 seconds
